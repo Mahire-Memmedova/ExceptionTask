@@ -1,0 +1,14 @@
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/bin/Debug/net10.0/AgeExceptionTask
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/bin/Debug/net10.0/AgeExceptionTask.deps.json
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/bin/Debug/net10.0/AgeExceptionTask.runtimeconfig.json
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/bin/Debug/net10.0/AgeExceptionTask.dll
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/bin/Debug/net10.0/AgeExceptionTask.pdb
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/AgeExceptionTask.GeneratedMSBuildEditorConfig.editorconfig
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/AgeExceptionTask.AssemblyInfoInputs.cache
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/AgeExceptionTask.AssemblyInfo.cs
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/AgeExceptionTask.csproj.CoreCompileInputs.cache
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/AgeExceptionTask.dll
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/refint/AgeExceptionTask.dll
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/AgeExceptionTask.pdb
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/AgeExceptionTask.genruntimeconfig.cache
+/Users/a1234/RiderProjects/ExceptionTask/AgeExceptionTask/obj/Debug/net10.0/ref/AgeExceptionTask.dll
